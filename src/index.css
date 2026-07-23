@@ -1,0 +1,54 @@
+:root {
+  --bg-beige: #FAF7F2;
+  --text-beige: #F8F3EA;
+  --burgundy-accent: #3A1219;
+  
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Montserrat', sans-serif;
+
+  /* 🚨 FORCE BOOTSTRAP TO USE BURGUNDY 🚨 */
+  --bs-body-color: var(--burgundy-accent);
+  --bs-body-bg: var(--bg-beige);
+}
+
+body {
+  background-color: var(--bg-beige) !important;
+  color: var(--burgundy-accent) !important; 
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .brand-font {
+  font-family: var(--font-heading);
+}
+
+/* 1. Bulletproof Navbar Fix for Mobile Scrolling */
+.navbar-light-glass {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1050;
+  background: rgba(250, 247, 242, 0.90);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(58, 18, 25, 0.1);
+  /* Forces hardware acceleration to prevent jumping on iOS/Android */
+  transform: translateZ(0); 
+}
+
+/* 2. Noticeable Check Availability Button */
+.btn-hero {
+  background-color: var(--burgundy-accent);
+  color: var(--bg-beige);
+  /* Adds a noticeable border to make it pop */
+  border: 2px solid #63222d; 
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-hero:hover, .btn-hero:active {
+  background-color: #240a0f;
+  border-color: #240a0f;
+  color: #ffffff;
+}
