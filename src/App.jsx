@@ -5,6 +5,7 @@ import About from './components/About';
 import Services from './components/Services';
 import Gallery from './components/Gallery';
 import ContactForm from './components/ContactForm';
+import Footer from './components/Footer';
 
 function App() {
   return (
@@ -15,11 +16,7 @@ function App() {
        <ContactForm />
       <Services />
       <Gallery />
-      
-      
-      <footer className="py-4 bg-dark text-center text-white-50 fs-7">
-        <small>© 2026 Camour Productions. All rights reserved.</small>
-      </footer>
+      <Footer />
     </div>
   );
 }
